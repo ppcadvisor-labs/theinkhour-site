@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Ink Hour</title>
+<meta name="description" content="The Ink Hour: one-colour dot pictures for a quiet evening. Opening soon.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alegreya:wght@500;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root { --paper:#F6F1E7; --ink:#26315A; --lamp:#E8B64A; --stone:#8A8478; }
+  * { box-sizing:border-box; }
+  html, body { margin:0; height:100%; }
+  body { background:var(--paper); color:var(--ink); font:18px/1.6 Inter, system-ui, -apple-system, sans-serif;
+         display:flex; align-items:center; justify-content:center; padding:48px 24px; }
+  main { max-width:960px; width:100%; display:grid; grid-template-columns:1fr 1fr; gap:64px; align-items:center; }
+  .art { display:flex; justify-content:center; }
+  .art img { width:100%; max-width:340px; height:auto; mix-blend-mode:multiply; }
+  .mark { font-family:"Courier Prime", ui-monospace, monospace; font-size:13px; letter-spacing:.18em; text-transform:uppercase; color:var(--stone); margin:0 0 20px; }
+  h1 { font-family:Alegreya, Georgia, serif; font-weight:700; font-size:clamp(44px, 7vw, 72px); line-height:1.02; margin:0 0 24px; text-wrap:balance; }
+  p { margin:0 0 16px; max-width:30ch; }
+  .soon { display:inline-flex; align-items:center; gap:10px; margin-top:16px; font-weight:500; }
+  .dot { width:12px; height:12px; border-radius:50%; background:var(--lamp); }
+  .contact { margin-top:40px; font-size:15px; color:var(--stone); }
+  .contact a { color:var(--ink); }
+  @media (max-width:720px) {
+    main { grid-template-columns:1fr; gap:32px; text-align:center; }
+    p { margin-left:auto; margin-right:auto; }
+    .art img { max-width:240px; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <div class="art"><img src="cow.png" alt="A highland cow drawn in black circles, half filled in" width="630" height="900"></div>
+  <div>
+    <p class="mark">The Ink Hour</p>
+    <h1>One pen. One quiet hour.</h1>
+    <p>Pictures made of circles. You fill them in with a black pen, one by one, and a portrait slowly appears.</p>
+    <p>No colours to choose. Nothing to get wrong.</p>
+    <div class="soon"><span class="dot"></span>Opening soon</div>
+    <p class="contact">Questions: <a href="mailto:support@theinkhour.com">support@theinkhour.com</a></p>
+  </div>
+</main>
+</body>
+</html>
